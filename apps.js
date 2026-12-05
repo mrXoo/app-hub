@@ -6,5 +6,6 @@ const appCatalog = [
     name: "FireIPTV",
     description: "Download the Android APK",
     url: "https://github.com/mrXoo/androidapps/raw/refs/heads/master/FORKED/FireIPTV.apk",
+    icon: "./icons/fireiptv.png",
   },
 ];
