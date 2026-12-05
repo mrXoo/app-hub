@@ -11,7 +11,7 @@ function makeCard(app) {
   link.href = app.url;
   name.textContent = app.name;
   description.textContent = app.description;
-  action.textContent = "Open app →";
+  action.textContent = "Download app →";
   action.setAttribute("aria-hidden", "true");
   if (app.icon) {
     const icon = document.createElement("img");
