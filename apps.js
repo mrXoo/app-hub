@@ -4,7 +4,7 @@ const appCatalog = [
   // { name: "My Tool", description: "What it does", url: "./apps/my-tool/", icon: "./icons/my-tool.png" },
   {
     name: "FireIPTV",
-    description: "Click to download the APK. This app requires a valid IPTV subscription. Contact to activate",
+    description: "Click to download the APK. This app requires a valid IPTV subscription. Contact kodiuserupdates@gmail.com to activate",
     url: "https://github.com/mrXoo/androidapps/raw/refs/heads/master/FORKED/FireIPTV.apk",
     icon: "./icons/fireiptv.png",
   },
