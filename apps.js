@@ -10,7 +10,7 @@ const appCatalog = [
   },
   {
     name: "FireFLIX",
-    description: "Download the Android APK",
+    description: "Click to download the APK. This app replaces the Stremio app. Stremio will need to be uninstalled before installing this app.",
     url: "https://github.com/mrXoo/androidapps/raw/refs/heads/master/FORKED/Fireflix.apk",
     icon: "./icons/fireflix.png",
   },
