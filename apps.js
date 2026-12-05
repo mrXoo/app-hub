@@ -2,4 +2,9 @@
 // or an HTTPS URL for apps hosted elsewhere.
 const appCatalog = [
   // { name: "My Tool", description: "What it does", url: "./apps/my-tool/", icon: "./icons/my-tool.png" },
+  {
+    name: "FireIPTV",
+    description: "Download the Android APK",
+    url: "https://github.com/mrXoo/androidapps/raw/refs/heads/master/FORKED/FireIPTV.apk",
+  },
 ];
