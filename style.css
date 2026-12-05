@@ -23,3 +23,4 @@ input { font: inherit; color: inherit; padding: .7rem 1rem; width: min(100%, 24r
 .grid h2 { font-size: 1.25rem; margin: 0; }
 .grid p { margin: .45rem 0 .75rem; color: #44545e; }
 .grid span { color: #115e50; font-weight: 650; }
+.app-icon { display: block; object-fit: contain; margin-bottom: .75rem; }
