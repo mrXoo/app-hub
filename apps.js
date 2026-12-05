@@ -12,5 +12,6 @@ const appCatalog = [
     name: "FireFLIX",
     description: "Download the Android APK",
     url: "https://github.com/mrXoo/androidapps/raw/refs/heads/master/FORKED/Fireflix.apk",
+    icon: "./icons/fireflix.png",
   },
 ];
