@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>App Hub</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./apps.js" defer></script>
+  <script src="./hub.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap brand"><span aria-hidden="true">▦</span> App Hub</div></header>
+  <main class="wrap">
+    <h1>Your apps</h1>
+    <p class="intro">Open your tools from one place.</p>
+    <label for="search" hidden>Search apps</label>
+    <input id="search" type="search" placeholder="Search apps" hidden>
+    <p id="status" role="status">Loading apps…</p>
+    <ul id="apps" class="grid" aria-label="Apps"></ul>
+  </main>
+  <noscript>Enable JavaScript to view the app directory.</noscript>
+</body>
+</html>
