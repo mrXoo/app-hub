@@ -13,6 +13,16 @@ function makeCard(app) {
   description.textContent = app.description;
   action.textContent = "Open app →";
   action.setAttribute("aria-hidden", "true");
+  if (app.icon) {
+    const icon = document.createElement("img");
+    icon.className = "app-icon";
+    icon.alt = "";
+    icon.width = 48;
+    icon.height = 48;
+    icon.addEventListener("error", () => icon.remove(), { once: true });
+    icon.src = app.icon;
+    link.append(icon);
+  }
   link.append(name, description, action);
   item.append(link);
   return item;
