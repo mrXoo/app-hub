@@ -1,5 +1,5 @@
 // Add one entry per app. Use a relative path for apps in this repository,
 // or an HTTPS URL for apps hosted elsewhere.
 const appCatalog = [
-  // { name: "My Tool", description: "What it does", url: "./apps/my-tool/" },
+  // { name: "My Tool", description: "What it does", url: "./apps/my-tool/", icon: "./icons/my-tool.png" },
 ];
