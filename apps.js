@@ -16,7 +16,7 @@ const appCatalog = [
   },
   {
     name: "Unbranded App",
-    description: "Click to download the APK.",
+    description: "Click to download the APK. This is a backup IPTV app. Download if needed.",
     url: "https://github.com/mrXoo/androidapps/raw/refs/heads/master/Generic%20App%20.apk",
     icon: "./icons/unbranded-app.png",
   },
