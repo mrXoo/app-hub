@@ -18,5 +18,6 @@ const appCatalog = [
     name: "Unbranded App",
     description: "Click to download the APK.",
     url: "https://github.com/mrXoo/androidapps/raw/refs/heads/master/Generic%20App%20.apk",
+    icon: "./icons/unbranded-app.png",
   },
 ];
