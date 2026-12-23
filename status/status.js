@@ -9,7 +9,7 @@ async function loadResults() {
     const response = await fetch(resultUrl + "?t=" + Date.now(), { cache: "no-store" });
     if (!response.ok) throw new Error("Results unavailable");
     const snapshot = await response.json();
-    const date = new Date(snapshot.checkedAt);
+    const date = new Date(snapshot.checkedAt ?? NaN);
     const fresh = Number.isFinite(date.getTime()) && Date.now() - date.getTime() < 45 * 60 * 1000;
     for (const row of rows) {
       const result = snapshot.results[row.dataset.host];
