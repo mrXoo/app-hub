@@ -1,1 +1,21 @@
-{"checkedAt":null,"results":{}}
+{
+  "checkedAt": "2026-12-23T05:48:51.029276+00:00",
+  "results": {
+    "kytv.xyz": {
+      "state": "online",
+      "detail": "HTTP 200"
+    },
+    "cdn-ky.com": {
+      "state": "online",
+      "detail": "HTTP 200"
+    },
+    "name-port.to": {
+      "state": "online",
+      "detail": "HTTP 200"
+    },
+    "limited-names.com": {
+      "state": "online",
+      "detail": "HTTP 200"
+    }
+  }
+}
