@@ -1,4 +1,4 @@
-const resultUrl = "https://raw.githubusercontent.com/mrXoo/app-hub/status-data/status/results.json";
+const resultUrl = "https://raw.githubusercontent.com/mrXoo/app-hub/refs/heads/status-data/status/results.json";
 const rows = document.querySelectorAll(".endpoint");
 const checked = document.querySelector("#checked");
 const refresh = document.querySelector("#refresh");
