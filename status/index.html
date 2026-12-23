@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Server Status | Fire APPS</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+  .endpoint { padding: 1rem 0; border-bottom: 1px solid #c9d3d8; }
+  .endpoint strong { display: inline-block; min-width: 13rem; }
+  .badge { display: inline-block; padding: .2rem .65rem; border-radius: .5rem; font-weight: 700; }
+  [data-state="online"] { background: #dcfce7; color: #14532d; }
+  [data-state="offline"] { background: #fee2e2; color: #991b1b; }
+  [data-state="unknown"] { background: #e5e7eb; color: #374151; }
+  button { font: inherit; padding: .5rem .8rem; }
+</style>
+<script src="./status.js" defer></script>
+</head>
+<body>
+<header><div class="wrap brand">Fire APPS</div></header>
+<main class="wrap">
+<p><a href="../">Back to Fire APPS</a></p>
+<h1>Server status</h1>
+<p>HTTP reachability on port 80. A response does not confirm that streaming works.</p>
+<div aria-live="polite">
+<div class="endpoint" data-host="kytv.xyz"><strong>kytv.xyz:80</strong> <span class="badge" data-state="unknown">Unknown</span> <span class="detail"></span></div>
+<div class="endpoint" data-host="cdn-ky.com"><strong>cdn-ky.com:80</strong> <span class="badge" data-state="unknown">Unknown</span> <span class="detail"></span></div>
+<div class="endpoint" data-host="name-port.to"><strong>name-port.to:80</strong> <span class="badge" data-state="unknown">Unknown</span> <span class="detail"></span></div>
+<div class="endpoint" data-host="limited-names.com"><strong>limited-names.com:80</strong> <span class="badge" data-state="unknown">Unknown</span> <span class="detail"></span></div>
+<p id="checked">Loading results…</p>
+</div>
+<button type="button" id="refresh">Refresh results</button>
+</main>
+</body>
+</html>

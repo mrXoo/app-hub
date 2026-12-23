@@ -1,0 +1,29 @@
+name: Check server status
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/server-status.yml'
+      - 'status/check.py'
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: server-status
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 status/check.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add status/results.json
+          git commit -m 'Update server status'
+          git pull --rebase origin main
+          git push origin HEAD:main
