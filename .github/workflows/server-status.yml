@@ -23,7 +23,9 @@ jobs:
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add status/results.json
-          git commit -m 'Update server status'
-          git pull --rebase origin main
-          git push origin HEAD:main
+          git fetch origin status-data
+          git worktree add --detach "$RUNNER_TEMP/status-data" FETCH_HEAD
+          cp status/results.json "$RUNNER_TEMP/status-data/status/results.json"
+          git -C "$RUNNER_TEMP/status-data" add status/results.json
+          git -C "$RUNNER_TEMP/status-data" commit -m 'Update server status'
+          git -C "$RUNNER_TEMP/status-data" push origin HEAD:status-data
