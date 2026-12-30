@@ -26,4 +26,9 @@ const appCatalog = [
     url: "https://github.com/mrXoo/androidapps/raw/refs/heads/master/FORKED/EdTVUK.apk",
     icon: "./icons/edtv.svg",
   },
+  {
+    name: "Ed Radio UK",
+    description: "Click to download the APK.",
+    url: "https://github.com/mrXoo/androidapps/raw/refs/heads/master/FORKED/EdRadioUK.apk",
+  },
 ];
